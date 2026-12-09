@@ -1,114 +1,86 @@
-# Cotizador de Seguros de Autos 🚗
+<div align="center">
 
-Este proyecto es una aplicación web para cotizar seguros de autos. Está desarrollado con **React**, utilizando **TailwindCSS** para los estilos, y sigue una arquitectura basada en **contextos y hooks** para una experiencia fluida y escalable.
+# 🚗 Cotizador de Seguro de Automóvil
 
----
+### Simulador de cotización según características del vehículo
 
-## 🛠️ Tecnologías
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-- **React**: Biblioteca para construir interfaces de usuario.
-- **TailwindCSS**: Framework CSS para estilos rápidos y consistentes.
-- **Context API**: Manejo global del estado de la aplicación.
-- **JavaScript (ES6+)**: Lenguaje principal para la lógica del proyecto.
+**Aplicación frontend que calcula una estimación ilustrativa a partir de la categoría del vehículo, el año y el plan seleccionado.**
 
----
-
-## 🚀 Características
-
-- Selección de marca, año y plan de seguro.
-- Cálculo dinámico del costo total del seguro.
-- Resumen detallado de la cotización.
-- Interfaz responsiva y amigable.
-- Carga con un spinner para una mejor experiencia de usuario.
+</div>
 
 ---
 
-## 📂 Estructura del Proyecto
+## Descripción
 
-```
-src/
-├── components/          # Componentes React
-│   ├── AppSeguro.jsx    # Componente principal de la aplicación
-│   ├── Error.jsx        # Muestra mensajes de error
-│   ├── Formulario.jsx   # Formulario para selección de datos
-│   ├── Resultado.jsx    # Muestra el resumen de la cotización
-│   ├── Spinner.jsx      # Indicador de carga
-├── constants/           # Constantes
-│   └── index.js         # Marcas, años y planes
-├── context/             # Contexto global
-│   └── CotizadorProvider.jsx # Proveedor del contexto global
-├── helpers/             # Funciones auxiliares
-│   └── index.js         # Funciones de cálculo y formateo
-├── hooks/               # Hooks personalizados
-│   └── useCotizador.jsx # Hook para manejar el contexto
-├── styles/              # Estilos adicionales
-│   └── Spinner.css      # Estilo personalizado para el Spinner
-├── assets/              # Recursos estáticos
-│   └── react.svg        # Logo de React
-├── index.css            # Estilos globales con TailwindCSS
-├── App.jsx              # Componente raíz
-├── main.jsx             # Punto de entrada
-└── index.html           # Plantilla HTML principal
-```
+El proyecto implementa un flujo de cotización interactivo. El usuario selecciona la categoría de su vehículo, el año de fabricación y el tipo de plan para obtener un resultado calculado por la aplicación.
 
----
+Es un simulador educativo y no representa una cotización emitida por una aseguradora ni una oferta contractual.
 
-## ⚙️ Instalación
+## Funcionalidades
 
-Sigue los pasos para ejecutar este proyecto en tu máquina local:
+- Selección de categoría del vehículo: europeo, americano o asiático.
+- Selección del año de fabricación.
+- Elección entre planes básico y completo.
+- Cálculo dinámico de una estimación.
+- Resumen del resultado.
+- Interfaz adaptable y estado de carga.
 
-1. Clona el repositorio:
-   ```bash
-   git clone https://github.com/tu-usuario/cotizador-seguros.git
-   ```
+## Tecnologías
 
-2. Accede al directorio del proyecto:
-   ```bash
-   cd cotizador-seguros
-   ```
+- **React 18:** interfaz y estado.
+- **Vite 6:** desarrollo y compilación.
+- **Tailwind CSS:** estilos.
+- **Context API:** gestión del estado compartido.
+- **JavaScript:** lógica de cálculo.
 
-3. Instala las dependencias:
-   ```bash
-   npm install
-   ```
+## 🚀 Instalación
 
-4. Ejecuta la aplicación:
-   ```bash
-   npm run dev
-   ```
+### Requisitos
 
-5. Abre [http://localhost:5173](http://localhost:5173) en tu navegador.
+- Node.js 18 o superior.
+- npm.
 
----
+### Ejecutar localmente
 
-## 📚 Uso
+~~~bash
+git clone https://github.com/KevPatterson/Cotizador-de-Seguro-de-Automovil-en-React.git
+cd Cotizador-de-Seguro-de-Automovil-en-React
+npm install
+npm run dev
+~~~
 
-1. Selecciona la marca de tu vehículo.
-2. Escoge el año de fabricación.
-3. Elige un plan (básico o completo).
-4. Haz clic en "Cotizar".
-5. Revisa el resumen con el costo total.
+Abre la dirección indicada por Vite (normalmente `http://localhost:5173`).
+
+### Scripts
+
+~~~bash
+npm run dev      # Servidor de desarrollo
+npm run build    # Compilación de producción
+npm run preview  # Vista previa del build
+npm run lint     # Revisión con ESLint
+~~~
+
+## Uso
+
+1. Selecciona la categoría del vehículo.
+2. Elige el año de fabricación.
+3. Selecciona un plan.
+4. Consulta el cálculo generado por la aplicación.
+
+## Nota
+
+Los resultados son estimaciones internas del simulador. No representan tarifas reales, cobertura garantizada ni asesoramiento contractual.
 
 ---
 
-## 🌟 Contribuciones
+<div align="center">
 
-¡Las contribuciones son bienvenidas! Si deseas mejorar este proyecto:
+Desarrollado por **[Kevin Reinaldo Patterson Forján](https://github.com/KevPatterson)**
 
-1. Haz un fork del repositorio.
-2. Crea una rama para tu característica o corrección:
-   ```bash
-   git checkout -b feature/nueva-caracteristica
-   ```
-3. Realiza tus cambios y haz un commit:
-   ```bash
-   git commit -m "Agregada nueva característica"
-   ```
-4. Envía tus cambios al repositorio remoto:
-   ```bash
-   git push origin feature/nueva-caracteristica
-   ```
-5. Abre un Pull Request en GitHub.
+[Repositorio](https://github.com/KevPatterson/Cotizador-de-Seguro-de-Automovil-en-React)
 
----
-
+</div>
